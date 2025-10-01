@@ -1,0 +1,12 @@
+#!/bin/sh
+[ -n "$IPKG_INSTROOT" ] || {
+    # Apply menu changes in running system
+    uci -q batch << EOL
+    set luci.$PKG_NAME=module
+    set luci.$PKG_NAME.name='شركتي Info'
+    set luci.$PKG_NAME.description='About شركتي'
+    commit luci
+EOL
+    echo "About Us page installed successfully!"
+}
+exit 0

@@ -1,0 +1,28 @@
+{
+    "admin": {
+        "children": {
+            "aboutus": {
+                "title": "About Us",
+                "order": 100,
+                "action": {
+                    "type": "firstchild"
+                },
+                "depends": {
+                    "acl": ["luci-app-mycompany"]
+                }
+            }
+        }
+    },
+    "admin/aboutus": {
+        "children": {
+            "info": {
+                "title": "About شركتي",
+                "order": 10,
+                "action": {
+                    "type": "view",
+                    "path": "aboutus/info"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,9 @@
+Package: luci-app-mycompany
+Version: 1.0
+Depends: libc, luci
+Source: custom
+Section: luci
+Architecture: all
+Installed-Size: 2048
+Description: Custom About Us page for شركتي
+ This package adds an About Us page to the LuCI web interface.
